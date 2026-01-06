@@ -1,0 +1,39 @@
+# .htaccess na raiz do projeto
+RewriteEngine On
+
+# Proteger diretórios importantes
+RedirectMatch 404 /\\.git
+RedirectMatch 404 /\\.env
+RedirectMatch 404 /config/
+RedirectMatch 404 /includes/
+
+# Permitir acesso a includes apenas para PHP interno
+<FilesMatch "\.(php|inc|tpl)$">
+    Order Deny,Allow
+    Deny from all
+    <IfModule mod_version.c>
+        <IfVersion < 2.4>
+            Allow from localhost
+            Allow from 127.0.0.1
+            Allow from ::1
+        </IfVersion>
+        <IfVersion >= 2.4>
+            Require local
+        </IfVersion>
+    </IfModule>
+</FilesMatch>
+
+# Exceções para arquivos específicos que podem ser acessados
+<Files "index.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
+# URL amigáveis
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+# Segurança adicional
+Options -Indexes
+ServerSignature Off

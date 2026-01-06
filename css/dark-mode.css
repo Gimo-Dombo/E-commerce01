@@ -1,0 +1,449 @@
+/* ==========================================================================
+   DARK MODE SPECIFIC STYLES
+   ========================================================================== */
+
+[data-theme="dark"] {
+    /* Ajustes específicos para dark mode */
+    
+    /* Glass effect adjustments */
+    .glass-effect {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(71, 85, 105, 0.3);
+    }
+    
+    /* Card adjustments */
+    .card,
+    .feature-card,
+    .product-card,
+    .deal-card,
+    .service-card,
+    .store-card {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+    }
+    
+    /* Form adjustments */
+    .form-control,
+    .select-custom,
+    .search-box input {
+        background: var(--dark-bg-tertiary);
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-primary);
+    }
+    
+    .form-control:focus,
+    .select-custom:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3);
+    }
+    
+    /* Button adjustments */
+    .btn-outline {
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-primary);
+    }
+    
+    .btn-outline:hover {
+        border-color: var(--primary-color);
+        color: var(--primary-color);
+    }
+    
+    /* Table adjustments */
+    table {
+        background: var(--dark-bg-secondary);
+        color: var(--dark-text-primary);
+        border-color: var(--dark-border-color);
+    }
+    
+    th, td {
+        border-color: var(--dark-border-color);
+    }
+    
+    /* Modal adjustments */
+    .modal-content {
+        background: var(--dark-bg-secondary);
+        color: var(--dark-text-primary);
+    }
+    
+    /* Toast adjustments */
+    .toast {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-primary);
+    }
+    
+    /* Tooltip adjustments */
+    .tooltip-text {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-primary);
+    }
+    
+    /* Dropdown adjustments */
+    .dropdown-menu {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+    }
+    
+    .dropdown-item:hover {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    /* Tab adjustments */
+    .tab-btn {
+        background: transparent;
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-secondary);
+    }
+    
+    .tab-btn.active {
+        background: var(--primary-color);
+        border-color: var(--primary-color);
+        color: white;
+    }
+    
+    /* Alert adjustments */
+    .alert {
+        background: rgba(var(--color), 0.1);
+        border-color: rgba(var(--color), 0.2);
+        color: rgba(var(--color), 0.9);
+    }
+    
+    /* Code blocks */
+    pre, code {
+        background: var(--dark-bg-tertiary);
+        color: var(--dark-text-primary);
+        border-color: var(--dark-border-color);
+    }
+    
+    /* Custom scrollbar for dark mode */
+    ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+    
+    ::-webkit-scrollbar-track {
+        background: var(--dark-bg-tertiary);
+        border-radius: 5px;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        background: var(--dark-border-color);
+        border-radius: 5px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--text-tertiary);
+    }
+    
+    /* Selection color */
+    ::selection {
+        background-color: var(--primary-color);
+        color: white;
+    }
+    
+    /* Focus rings */
+    :focus {
+        outline: 2px solid var(--primary-color);
+        outline-offset: 2px;
+    }
+    
+    /* Images with dark background */
+    img {
+        filter: brightness(0.9) contrast(1.1);
+    }
+    
+    /* SVG icons */
+    svg {
+        fill: var(--dark-text-primary);
+    }
+    
+    /* Placeholder text */
+    ::placeholder {
+        color: var(--dark-text-tertiary);
+    }
+    
+    /* Disabled elements */
+    :disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+    
+    /* Loading animations */
+    .loader-spinner {
+        border-color: var(--dark-border-color);
+        border-top-color: var(--primary-color);
+    }
+    
+    /* Progress bars */
+    .progress {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    .progress-bar {
+        background: var(--gradient-primary);
+    }
+    
+    /* Badges */
+    .badge {
+        background: var(--dark-bg-tertiary);
+        color: var(--dark-text-primary);
+    }
+    
+    .badge-outline {
+        background: transparent;
+        border-color: currentColor;
+        color: currentColor;
+    }
+    
+    /* Shadows - mais suaves no dark mode */
+    .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3); }
+    .shadow-md { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3); }
+    .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3); }
+    .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3); }
+    .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.3); }
+    
+    /* Specific component adjustments */
+    .search-suggestions,
+    .currency-dropdown-content,
+    .user-dropdown,
+    .notifications-dropdown,
+    .messages-dropdown,
+    .cart-dropdown {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+    }
+    
+    .search-suggestion:hover,
+    .currency-option:hover,
+    .user-link:hover {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    /* Hero slider text contrast */
+    .slide-title {
+        background: linear-gradient(135deg, var(--dark-text-primary) 0%, var(--primary-color) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    /* Testimonials in dark mode */
+    .testimonial-card {
+        background: var(--dark-bg-secondary);
+        border-color: var(--dark-border-color);
+    }
+    
+    /* App download section in dark mode */
+    .app-download {
+        background: linear-gradient(135deg, var(--primary-dark) 0%, #1e1b4b 100%);
+    }
+    
+    /* Footer in dark mode */
+    .footer {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    /* Input groups */
+    .input-group input {
+        background: var(--dark-bg-tertiary);
+        border-color: var(--dark-border-color);
+        color: var(--dark-text-primary);
+    }
+    
+    /* Checkboxes and radios */
+    .form-check-input {
+        background: var(--dark-bg-tertiary);
+        border-color: var(--dark-border-color);
+    }
+    
+    .form-check-input:checked {
+        background: var(--primary-color);
+        border-color: var(--primary-color);
+    }
+    
+    /* Range inputs */
+    .form-range {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    .form-range::-webkit-slider-thumb {
+        background: var(--primary-color);
+        border-color: var(--dark-bg-secondary);
+    }
+    
+    /* Toggle switches */
+    .toggle-switch {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    .toggle-switch:checked {
+        background: var(--primary-color);
+    }
+    
+    /* AI Assistant specific */
+    .ai-assistant-modal {
+        background: var(--dark-bg-secondary);
+    }
+    
+    .message-content {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    .ai-message.user .message-content {
+        background: var(--primary-color);
+    }
+    
+    /* Quick cart sidebar */
+    .quick-cart-sidebar {
+        background: var(--dark-bg-secondary);
+    }
+    
+    .cart-sidebar-footer {
+        background: var(--dark-bg-tertiary);
+    }
+    
+    /* Countdown timer */
+    .countdown-deal {
+        background: var(--dark-bg-secondary);
+        border-color: var(--danger-color);
+    }
+    
+    /* Rating stars */
+    .stars {
+        color: var(--warning-color);
+    }
+    
+    /* Price colors */
+    .current-price {
+        color: var(--primary-color);
+    }
+    
+    .original-price {
+        color: var(--dark-text-tertiary);
+    }
+    
+    /* Status indicators */
+    .status-online {
+        color: var(--success-color);
+    }
+    
+    .status-offline {
+        color: var(--danger-color);
+    }
+    
+    .status-pending {
+        color: var(--warning-color);
+    }
+    
+    /* Gradient overlays */
+    .gradient-overlay {
+        background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+    }
+    
+    /* Backdrop filters for performance */
+    .backdrop-blur {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+    
+    /* Focus visible for keyboard navigation */
+    :focus-visible {
+        outline: 2px solid var(--primary-color);
+        outline-offset: 2px;
+    }
+    
+    /* Reduced transparency for better readability */
+    .transparent-bg {
+        background: rgba(30, 41, 59, 0.95);
+    }
+    
+    /* Links in dark mode */
+    a:not(.btn):hover {
+        color: var(--primary-light);
+    }
+    
+    /* Headings with better contrast */
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--dark-text-primary);
+    }
+    
+    /* Paragraph text */
+    p, li, span:not(.badge) {
+        color: var(--dark-text-secondary);
+    }
+    
+    /* Small text */
+    small {
+        color: var(--dark-text-tertiary);
+    }
+    
+    /* Dividers */
+    .divider {
+        background: var(--dark-border-color);
+    }
+    
+    /* Borders for better definition */
+    .border-enhanced {
+        border: 2px solid var(--dark-border-color);
+    }
+    
+    /* Active states */
+    .active {
+        background: var(--primary-color);
+        color: white;
+    }
+    
+    /* Hover states with better visibility */
+    .hover\:bg-gray-800:hover {
+        background-color: var(--dark-bg-tertiary);
+    }
+    
+    /* Text colors with better contrast */
+    .text-gray-700 {
+        color: var(--dark-text-secondary);
+    }
+    
+    .text-gray-500 {
+        color: var(--dark-text-tertiary);
+    }
+    
+    /* Background colors */
+    .bg-gray-100 {
+        background-color: var(--dark-bg-tertiary);
+    }
+    
+    .bg-white {
+        background-color: var(--dark-bg-secondary);
+    }
+    
+    /* Utility classes for dark mode */
+    .dark\:bg-gray-800 {
+        background-color: var(--dark-bg-tertiary);
+    }
+    
+    .dark\:text-white {
+        color: var(--dark-text-primary);
+    }
+    
+    .dark\:border-gray-700 {
+        border-color: var(--dark-border-color);
+    }
+    
+    /* Print styles for dark mode */
+    @media print {
+        body {
+            color: #000 !important;
+            background: #fff !important;
+            filter: contrast(100%) brightness(100%) !important;
+        }
+        
+        * {
+            background: transparent !important;
+            color: #000 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+        }
+    }
+}
